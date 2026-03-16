@@ -2,20 +2,20 @@
 
 :root {
   /* Colors */
-  --bg-primary: #FFFDD0; /* Cream */
-  --bg-secondary: #FAFAFA; /* Soft White */
+  --bg-primary: #FFFFFF; /* Clean White */
+  --bg-secondary: #F3F4F6; /* Light Gray */
   --bg-card: #FFFFFF;
   
-  --text-primary: #5D4037; /* Chocolate Brown */
-  --text-secondary: #8D6E63; /* Lighter Brown */
-  --text-accent: #FF69B4; /* Strawberry Pink */
+  --text-primary: #1F2937; /* Very Dark Gray / Navy */
+  --text-secondary: #4B5563; /* Medium Gray */
+  --text-accent: #FF5722; /* Vibrant Orange for food appetite */
   
-  --accent-gold: #FF69B4; /* Reusing variable name for primary accent (Strawberry) to minimize refactor */
-  --accent-gold-dim: #D81B60; /* Darker Pink */
-  --accent-gold-glow: rgba(255, 105, 180, 0.3);
+  --accent-gold: #FF5722; /* Reusing variable name for primary accent to minimize refactor */
+  --accent-gold-dim: #E64A19; /* Darker Orange */
+  --accent-gold-glow: rgba(255, 87, 34, 0.3);
 
   /* Typography */
-  --font-heading: 'Playfair Display', serif;
+  --font-heading: 'Outfit', sans-serif;
   --font-body: 'Outfit', sans-serif;
 
   /* Spacing */

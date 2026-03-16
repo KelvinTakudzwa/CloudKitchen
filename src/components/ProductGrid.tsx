@@ -14,7 +14,7 @@ const ProductGrid = () => {
     useEffect(() => {
         const fetchProducts = async () => {
             const { data, error } = await supabase
-                .from('kayla_sweets_products')
+                .from('cut_canteen_products')
                 .select('*')
                 .order('created_at', { ascending: false });
 
@@ -38,8 +38,8 @@ const ProductGrid = () => {
         <section id="shop" className="products-section">
             <div className="container">
                 <div className="section-header">
-                    <h2 className="section-title">Curated Collection</h2>
-                    <p className="section-subtitle">Discover our most coveted pieces.</p>
+                    <h2 className="section-title">Daily Menu</h2>
+                    <p className="section-subtitle">Fresh meals prepared every day.</p>
                 </div>
 
                 {loading ? (

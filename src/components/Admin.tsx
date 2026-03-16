@@ -22,7 +22,7 @@ const Admin = () => {
     }, []);
 
     const fetchProducts = async () => {
-        const { data, error } = await supabase.from('kayla_sweets_products').select('*').order('created_at', { ascending: false });
+        const { data, error } = await supabase.from('cut_canteen_products').select('*').order('created_at', { ascending: false });
         if (data) setProducts(data);
         if (error) console.error(error);
     };
@@ -57,7 +57,7 @@ const Admin = () => {
                 .getPublicUrl(filePath);
 
             // 3. Insert into Database
-            const { error: dbError } = await supabase.from('kayla_sweets_products').insert([
+            const { error: dbError } = await supabase.from('cut_canteen_products').insert([
                 {
                     name,
                     price,
@@ -84,7 +84,7 @@ const Admin = () => {
     const handleDelete = async (id: number) => {
         if (!confirm('Are you sure you want to delete this product?')) return;
 
-        const { error } = await supabase.from('kayla_sweets_products').delete().eq('id', id);
+        const { error } = await supabase.from('cut_canteen_products').delete().eq('id', id);
         if (error) {
             alert('Error deleting');
         } else {
@@ -101,7 +101,7 @@ const Admin = () => {
             const data = JSON.parse(importData);
             if (!Array.isArray(data)) throw new Error('Input must be a JSON array');
 
-            const { error } = await supabase.from('kayla_sweets_products').insert(data);
+            const { error } = await supabase.from('cut_canteen_products').insert(data);
             if (error) throw error;
 
             setImportMessage(`Successfully imported ${data.length} products!`);
@@ -150,7 +150,7 @@ const Admin = () => {
                     .getPublicUrl(filePath);
 
                 // Insert
-                const { error: dbError } = await supabase.from('kayla_sweets_products').insert([{
+                const { error: dbError } = await supabase.from('cut_canteen_products').insert([{
                     name: file.name.split('.')[0], // Use filename as name
                     price: '$0.00',
                     tag: 'New Arrival',

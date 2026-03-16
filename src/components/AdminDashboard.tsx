@@ -22,7 +22,7 @@ const AdminDashboard = () => {
     const fetchProducts = async () => {
         setLoading(true);
         const { data, error } = await supabase
-            .from('products')
+            .from('cut_canteen_products')
             .select('*')
             .order('created_at', { ascending: false });
 
@@ -35,7 +35,7 @@ const AdminDashboard = () => {
         if (!confirm('Are you sure you want to delete this product?')) return;
 
         const { error } = await supabase
-            .from('products')
+            .from('cut_canteen_products')
             .delete()
             .eq('id', id);
 

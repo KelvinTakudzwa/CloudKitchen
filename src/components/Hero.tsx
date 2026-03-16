@@ -7,21 +7,21 @@ const Hero = () => {
     <section className="hero" style={{ backgroundImage: `url(${heroBg})` }}>
       <div className="hero-overlay"></div>
       <div className="container hero-content">
-        <h2 className="hero-subtitle">Premium Confectionery</h2>
+        <h2 className="hero-subtitle">Premium Campus Dining</h2>
         <h1 className="hero-title">
-          Taste the Joy <br />
-          <span className="text-gold">In Every Bite.</span>
+          Fuel Your <br />
+          <span className="text-gold">Study Sessions.</span>
         </h1>
         <p className="hero-desc">
-          Handcrafted in Zimbabwe. Designed for the sweet tooth.
-          Experience the fusion of rich flavors and delightful treats.
+          Fresh, fast, and satisfying meals right here at CloudKitchen.
+          Experience a variety of flavors designed for student life.
         </p>
 
         <button
           className="btn-primary"
           onClick={() => document.getElementById('shop')?.scrollIntoView({ behavior: 'smooth' })}
         >
-          Shop Collection <ArrowRight size={20} />
+          View Menu <ArrowRight size={20} />
         </button>
       </div>
     </section>

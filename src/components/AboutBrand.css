@@ -49,29 +49,18 @@
 
 .about-visual {
   position: relative;
-  height: 500px;
-}
-
-.visual-box {
-  position: absolute;
-  border: 1px solid var(--accent-gold);
-}
-
-.box-1 {
-  width: 100%; /* Made wider for better impact */
+  display: flex;
+  justify-content: center;
+  align-items: center;
   height: 100%;
-  top: 0;
-  left: 0;
-  background: url('../assets/about-sweets.png');
-  background-size: cover;
-  background-position: center;
-  z-index: 1;
-  border: none; /* Remove border for cleaner look with image */
-  box-shadow: 20px 20px 0 var(--accent-gold); /* Stylistic offset shadow */
 }
 
-.box-2 {
-  display: none;
+.about-image {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 20px 20px 0 var(--accent-gold);
 }
 
 @media (max-width: 968px) {
